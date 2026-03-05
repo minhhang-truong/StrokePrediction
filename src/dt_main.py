@@ -81,3 +81,5 @@ if __name__ == "__main__":
 
     f_beta_per_class = fbeta_score(y_test, y_pred, beta=2, average=None)
     print(f"F-beta score for each class: {f_beta_per_class}")
+
+##
